@@ -8,7 +8,7 @@ print("4. git branch -M main    → Menetapkan branch utama dengan nama 'main'")
 print("5. git remote add origin [URL GitHub] → Menghubungkan repository lokal ke GitHub")
 print("6. git push -u origin main → Mengunggah perubahan ke repository GitHub")
 
-print("\nCatatan:")
+print("\nCatatan:HALO NAMA SAYA ANDI YOGI SEPTAMIKHA")
 print("- Git berfungsi untuk mencatat dan mengelola versi kode di komputer lokal.")
 print("- GitHub berfungsi sebagai penyimpanan online untuk repository Git agar bisa diakses dan dikerjakan secara kolaboratif.")
 
